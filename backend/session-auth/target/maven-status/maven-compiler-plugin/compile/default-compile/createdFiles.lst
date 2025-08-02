@@ -1,0 +1,3 @@
+com\example\sessionauth\SecurityConfig.class
+com\example\sessionauth\SessionAuthApplication.class
+com\example\sessionauth\HelloController.class
